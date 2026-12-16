@@ -30,4 +30,4 @@ Login, role-specific dashboards, course catalogue, course workspace, and the AI 
 
 ## Scope notes
 
-The demo build runs on seeded fictional data. The Assignments tab and the Overview and Announcements text are static placeholders in this version.
+The local build runs on seeded fictional data. The Assignments tab and the Overview and Announcements text are static placeholders in this version.

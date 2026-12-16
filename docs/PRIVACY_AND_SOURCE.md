@@ -20,7 +20,7 @@ A portfolio showcase for an application. It describes the engineering of AI-LMS;
 
 ## Screenshots
 
-Screenshots are captures of a local build running on fictional demo data: invented people, courses, lecture text and accounts. AI responses shown were produced by a local stand-in for the language model, not by a hosted provider.
+Screenshots are captures of a local build running on fictional sample data: invented people, courses, lecture text and accounts. AI responses shown were produced by a local stand-in for the language model, not by a hosted provider.
 
 ## Third-party components and licences
 

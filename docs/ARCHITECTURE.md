@@ -30,6 +30,6 @@ flowchart LR
 
 **Models.** Generation uses a Llama 4 Maverick model through OpenRouter. Verification uses a LoRA fine-tuned Llama-3-8B hosted on Together.ai, with fallback to the base model if it returns nothing.
 
-## Demo build
+## Portfolio build
 
-The demo replaces hosted Supabase and the hosted LLM endpoints with local stand-ins. Embedding, chunking, retrieval ranking, workflow control flow and export are the real code; model text outputs are scripted.
+This build replaces hosted Supabase and the hosted LLM endpoints with local stand-ins. Embedding, chunking, retrieval ranking, workflow control flow and export are the real code; model text outputs are scripted.

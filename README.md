@@ -4,7 +4,7 @@
 
 **A learning management system where instructors and students get AI tools grounded in the course's own material: quizzes, assignments, summaries, flashcards, practice questions and lecture chat.**
 
-### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/ai-lms/index.html)
+### [Live link: try it in the browser](https://fw-global-orpin.vercel.app/demos/ai-lms/index.html)
 
 Next.js · React · FastAPI · LangGraph · Supabase · Llama models
 
@@ -27,7 +27,7 @@ Next.js · React · FastAPI · LangGraph · Supabase · Llama models
     <td><img src="assets/screenshots/ai-lms-lecture-summary.webp" width="440" alt="Student lecture summary tool with generated summary" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 </div>
 
@@ -81,9 +81,9 @@ A Next.js client with middleware-guarded routes and server actions talks to a Fa
 
 ## Scope
 
-- The demo build runs on seeded fictional data. Hosted Supabase and hosted LLM endpoints are replaced locally by stand-ins.
-- Real in the demo: application code, document chunking and embedding, retrieval ranking, LangGraph control flow, exports and UI.
-- Scripted in the demo: the language-model text responses.
+- The local build runs on seeded fictional data. Hosted Supabase and hosted LLM endpoints are replaced locally by stand-ins.
+- Real in this build: application code, document chunking and embedding, retrieval ranking, LangGraph control flow, exports and UI.
+- Scripted in this build: the language-model text responses.
 - Placeholder in this version: Overview, Announcements and Assignments tab content.
 
 ## Documentation

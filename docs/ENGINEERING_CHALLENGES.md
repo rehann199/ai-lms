@@ -20,7 +20,7 @@ Generation takes several seconds and involves several model calls. The UI shows 
 
 One app serves three audiences. Role is stored per enrolment, so the same account can be instructor in one course and student in another, and the course page renders the matching view.
 
-## Making it demonstrable without hosted services
+## Running it without hosted services
 
 The original system depends on hosted Supabase and hosted LLM endpoints. For the showcase, local stand-ins mimic the auth, table, storage and vector-search APIs and the chat-completion endpoints, so the unmodified application code can run end to end. Only model text is scripted.
 

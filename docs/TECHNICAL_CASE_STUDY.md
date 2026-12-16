@@ -27,5 +27,5 @@ A single Next.js application serves admin, instructor and student views. Course 
 ## Results and limits
 
 - The end-to-end flows (upload, ingest, retrieve, generate, export) run locally against seeded fictional courses.
-- Output quality in the demo is not representative, because model responses are scripted.
+- Output quality in this build is not representative, because model responses are scripted.
 - Pinned Python dependencies target Python 3.10.
