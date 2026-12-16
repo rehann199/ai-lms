@@ -4,6 +4,8 @@
 
 **A learning management system where instructors and students get AI tools grounded in the course's own material: quizzes, assignments, summaries, flashcards, practice questions and lecture chat.**
 
+### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/ai-lms/index.html)
+
 Next.js · React · FastAPI · LangGraph · Supabase · Llama models
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
@@ -77,7 +79,7 @@ A Next.js client with middleware-guarded routes and server actions talks to a Fa
 - LoRA fine-tuned Llama-3-8B verifier with fallback to the base model
 - One Next.js app serving admin, instructor and student roles, with PDF and notebook export
 
-## Status & Scope
+## Scope
 
 - The demo build runs on seeded fictional data. Hosted Supabase and hosted LLM endpoints are replaced locally by stand-ins.
 - Real in the demo: application code, document chunking and embedding, retrieval ranking, LangGraph control flow, exports and UI.
